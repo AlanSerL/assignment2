@@ -1,8 +1,8 @@
-public class Track extends Vehicle {
+public class Truck extends Vehicle {
     private double capacity; // in tons
     private int numAxles;
 
-    public Truck(String brand, int year, double capacity, int numAxles) {
+    public Truck (String brand, int year, double capacity, int numAxles) {
         super(brand, year); // constructor chaining
         this.capacity = capacity;
         this.numAxles = numAxles;
